@@ -1,13 +1,14 @@
 # redwarf
 
 ## Description
-Project redwarf
+Generic "generator" crate using `fundsp` and `rayon`, possibly for procedural content or signal generation.
 
 ## Goals
-- [ ] Add project goals
+- [ ] Generate content/signals
+- [ ] Utilize parallelism
 
 ## Progress
-- [ ] Initial setup
+- [ ] Crate initialized
 
 ---
 *AI assisted*
